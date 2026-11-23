@@ -15,3 +15,24 @@ else:
 
 
 
+
+language = "English"
+
+if language == "English":
+    print("Hello")
+elif language == "Polish":
+    print("Dzien dobry")
+elif language == "Spanish":
+    print("Hola")
+elif language == "German":
+    print("Hallo")
+elif language == "Chinese":
+    print("你好")
+else:
+    print("I do not know this language yet")
+
+
+
+
+
+
